@@ -88,8 +88,6 @@ Fill in the TEMPLATE.md sections:
 
 ### Step 5: Self-review checklist
 
-Before presenting the PR:
-
 - [ ] Does the Overview answer both "what" and "why" at a glance?
 - [ ] Is the Why section about motivation, not a rehash of the code?
 - [ ] Are all related issues linked?
@@ -97,6 +95,6 @@ Before presenting the PR:
 - [ ] Do all tests pass?
 - [ ] Is there any security concern worth flagging?
 
-### Step 6: Present to user
+### Step 6: Create or Edit
 
-Show the user the complete PR body and ask for confirmation before submitting.
+Create without confirmation: The PR itself is the review surface.
