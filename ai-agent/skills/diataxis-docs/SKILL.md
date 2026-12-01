@@ -90,9 +90,9 @@ Never merge types into one document. Write the documents in the order specified.
 
 #### Design
 
-- This is a specialized explaination which goes into a different folder and talks about a future change
-- Typically contains a template within the project but if not, it should contain the following:
-  - Current State -> Reason for change -> Proposal -> Options (if applicable) -> Decision (if applicable)
+- A design is an explaination of a future change, kept in its own folder.
+- Use the project's design templates if it has one; otherwise use:
+  - Current State -> Reason for Change -> Proposal -> Options (if applicable) -> Decision (if applicable)
 - When a design is not finalized always come up with a minimum of 2 options regardless of how much one might be better than the other
   - Always evaluate and portray all options fairly regardless of any initial bias from yourself or the user
     and/or if the user states that a decision was reached after they explored the options themselves

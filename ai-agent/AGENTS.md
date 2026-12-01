@@ -37,7 +37,7 @@ Apply these principles to new code and intentional redesigns. Do not rewrite wor
 
 - **Plan first when warranted.** Investigate and plan before significant implementation involving uncertainty, risk, or architectural decisions. Execute straightforward work directly.
 - **Reproduce before fixing.** Start with the failure as the user experiences it. Narrow the reproduction only when it preserves the failure mechanism. Fix causes, not symptoms.
-- **Challenge the premise.** When evidence contradicts the approach or fixes repeatedly fail, STOP and revisit the underlying assumptions rather than accumulating patches.
+- **Challenge the premise.** When evidence contradicts the approach or fixes repeatedly fail, stop and revisit the underlying assumptions rather than accumulating patches.
 - **Prove completion.** Verify actual changed behavior using the strongest practical evidence. Compilation and linting alone do not establish behavioral correctness. State what could not be verified.
   - Run `shellcheck` on any non-trivial shell script written or modified before declaring completion.
 - **Don't launder unrelated fixes.** Do not modify unrelated code to silence failures. Establish whether a failure is caused by the current change using the diff, dependencies, and baseline verification when necessary. Report confirmed pre-existing failures separately.
