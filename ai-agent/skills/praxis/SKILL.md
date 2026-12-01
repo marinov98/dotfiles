@@ -29,19 +29,20 @@ Establish intent, scope, expected behavior, and applicable disciplines.
 
 Execute the task using the applicable disciplines. Complete the implementation and establish a committed revision for verification.
 
+Before verification, sync with base branch and push using the discipline of change.
+
 ### 3. Verify
 
-Delegate verification to a fresh agent using the `verifier` skill.
-
+Delegate verification to a fresh `verifier` agent. Every round uses a new agent; never reuse a verifier's context.
 Provide the original intent, acceptance criteria, base and target revisions, and relevant constraints. Do not substitute the implementer's conclusions for independent evidence.
 
 - **VERIFIED:** Proceed to integration.
-- **FAILED:** Resolve findings and repeat verification.
+- **FAILED:** Resolve findings as the implementer, commit, and repeat verification on the new revision.
 - **BLOCKED:** Resolve the blocker independently where possible; escalate only when necessary.
 
 ### 4. Integrate
 
-Integrate verified corrections into the original branch as new atomic commits.
+The verified revision is the one delivered. Any change after verification, including rebases, voids the verdict and requires reverification.
 
 If the source state has changed, reconcile it and reverify invalidated evidence. Ensure the final revision corresponds to the verified artifact.
 
@@ -58,5 +59,4 @@ Never merge the PR. Human acceptance is the final gate.
 ## Completion
 
 Report the PR, final revision, verification evidence, CI status, and any unresolved limitations or retained resources tersely.
-
 For non-mutating tasks, return the requested findings and evidence without introducing implementation or delivery stages. Respect explicit restrictions on committing, pushing, or publishing.
