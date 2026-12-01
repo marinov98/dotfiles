@@ -1,13 +1,14 @@
 ---
 name: diataxis-docs
-description: Write or revise technical documentation using the Diátaxis framework. Use when the user asks to write, draft, restructure or review docs, guides, READMEs, references, tutorials or explanations. Breaks a topic into one document per Diátaxis type it needs, proposes that set, then writes each document to its type's invariants, stating only verified facts.
+description: Write or revise technical documentation using the Diátaxis framework. Use when the user asks to write, draft, restructure or review docs, guides, READMEs, references, tutorials or explanations. Breaks a topic into one document per Diátaxis type it needs, states that set, then writes each document to its type's invariants, stating only verified facts.
 ---
 
 # Diátaxis Documentation
 
-A document has one type and one job. A topic usually needs several documents. Break the topic down, get the set confirmed, write each document to its type's invariants, verify every fact.
+A document has one type and one job. A topic usually needs several documents. Break the topic down, state the set, write each document to its type's invariants, verify every fact.
+Do not wait for approval between stages.
 
-## 1. Propose
+## 1. Plan
 
 ### Decompose the topic
 
@@ -26,10 +27,10 @@ Before proposing a new document, check the existing docs. If one already covers 
 
 ### Present the set
 
-Present every proposed document in this form, followed by the links between them, and wait for confirmation:
+State every planned document in this form, followed by the links between them, then proceed to writing:
 
 ```
-Type: <tutorial | how-to | reference | explanation>
+Type: <tutorial | how-to | reference | explanation | design>
 Reader: <who, and what they are doing right now>
 Goal: <one sentence: what the reader can do or knows after reading>
 Title: <title>
@@ -39,13 +40,13 @@ New or existing: <new | extends path>
 Links: <document> → <document>: <why the reader follows this link>
 ```
 
-Never merge types into one document. Write the documents in the order the user confirms. If none is given, write reference first, because the others link to it.
+Never merge types into one document. Write the documents in the order specified. If none is given, write reference first, because the others link to it.
 
 ## 2. Write
 
 ### Invariants for every type
 
-- Every statement is a fact verified against the source: code, config, command output, or the user's own words. Do not write a fact you have not verified. Ask the user, or leave it out.
+- Every statement is a fact verified against the source: code, config, command output, or the user's own words. Do not write a fact you have not verified, leave it out in that case.
 - No hedging: no "typically", "usually", "might", "should generally", "it's worth noting". If a statement is conditional, state the condition.
 - No preamble, no summary, no closing remarks. The first sentence does work. The last sentence does work.
 - One idea per paragraph. One action per step.
@@ -102,7 +103,7 @@ Never merge types into one document. Write the documents in the order the user c
 
 Do not report the document as done until all of these are true:
 
-- [ ] Each document matches its type in the confirmed proposal. No paragraph belongs to another type.
+- [ ] Each document matches its type in the stated plan. No paragraph belongs to another type.
 - [ ] No fact is repeated across documents. Each fact lives in one document, and the others link to it.
 - [ ] Every fact traces to a source you read in this session.
 - [ ] Removing any sentence would lose information.
