@@ -1,5 +1,6 @@
 ---
 name: praxis
+disable-model-invocation: true
 description: Own engineering work from implementation through independent verification and PR delivery. Select and compose the applicable engineering disciplines. Human acceptance is the final gate.
 ---
 
