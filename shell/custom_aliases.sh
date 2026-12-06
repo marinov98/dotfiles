@@ -76,5 +76,7 @@ fi
 MULTIPLEXER="tmux"
 if command -v "$MULTIPLEXER" >/dev/null 2>&1; then
   alias tdev="~/.config/$MULTIPLEXER/scripts/dev.sh"
-  alias tl="~/.config/$MULTIPLEXER/scripts/session-switcher.sh"
+  if [ "$MULTIPLEXER" = "tmux" ]; then
+    alias tl="~/.config/tmux/scripts/session-switcher.sh"
+  fi
 fi
