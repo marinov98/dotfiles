@@ -5,8 +5,6 @@
   "defaultModel": "mimo-v2.5-free",
   "defaultThinkingLevel": "medium",
   "packages": [
-    "npm:pi-web-access",
-    "npm:pi-mcp-adapter",
-    "npm:context-mode"
+    "npm:pi-web-access"
   ]
 }
