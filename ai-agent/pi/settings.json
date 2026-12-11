@@ -2,8 +2,9 @@
   "lastChangelogVersion": "0.79.6",
   "theme": "dark",
   "defaultProvider": "opencode",
-  "defaultModel": "mimo-v2.5-free",
+  "defaultModel": "big-pickle",
   "defaultThinkingLevel": "medium",
+  "radiusIntroShown": true,
   "packages": [
     "npm:pi-web-access"
   ]
