@@ -27,8 +27,8 @@ return {
           end
         }
       })
-      vim.opt.showmode = false -- avoid duplicate showings of mode
-      vim.opt.showcmd = false  -- don't show commands'
+      vim.o.showmode = false -- avoid duplicate showings of mode
+      vim.o.showcmd = false  -- don't show commands'
     end
   },
 }

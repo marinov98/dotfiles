@@ -9,41 +9,41 @@ vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
 
 -- Line Numbers
-vim.opt.nu = true
-vim.opt.relativenumber = true
+vim.o.nu = true
+vim.o.relativenumber = true
 
-vim.opt.mouse = 'a' -- enable the mouse in all modes
-vim.opt.updatetime = 100
-vim.opt.tabstop = 2
-vim.opt.softtabstop = 2
-vim.opt.shiftwidth = 2
-vim.opt.expandtab = true
-vim.opt.signcolumn = 'yes'
-vim.opt.laststatus = 3 -- global status
-vim.opt.smartindent = true
-vim.opt.wrap = false
+vim.o.mouse = 'a' -- enable the mouse in all modes
+vim.o.updatetime = 100
+vim.o.tabstop = 2
+vim.o.softtabstop = 2
+vim.o.shiftwidth = 2
+vim.o.expandtab = true
+vim.o.signcolumn = 'yes'
+vim.o.laststatus = 3 -- global status
+vim.o.smartindent = true
+vim.o.wrap = false
 
-vim.opt.ignorecase = true
-vim.opt.smartcase = true
+vim.o.ignorecase = true
+vim.o.smartcase = true
 
-vim.opt.swapfile = false
-vim.opt.backup = false
-vim.opt.undofile = false
+vim.o.swapfile = false
+vim.o.backup = false
+vim.o.undofile = false
 
-vim.opt.hlsearch = false
-vim.opt.incsearch = true
+vim.o.hlsearch = false
+vim.o.incsearch = true
 
-vim.opt.pumheight = 10 -- how many candidates to show on a popup
-vim.opt.completeopt = "menu,menuone,noselect"
+vim.o.pumheight = 10 -- how many candidates to show on a popup
+vim.o.completeopt = "menu,menuone,noselect"
 
-vim.opt.termguicolors = true
-vim.opt.splitbelow = true -- split go below
-vim.opt.splitright = true -- vertical split to the right
+vim.o.termguicolors = true
+vim.o.splitbelow = true -- split go below
+vim.o.splitright = true -- vertical split to the right
 
 -- clipboard, cursors
-vim.opt.cursorline = true
-vim.opt.clipboard = "unnamedplus" -- use system clipboard
-vim.opt.errorbells = false        -- no sounds on error
+vim.o.cursorline = true
+vim.o.clipboard = "unnamedplus" -- use system clipboard
+vim.o.errorbells = false        -- no sounds on error
 
 -- OSC 52
 local osc52_on = vim.env.NVIM_OSC52 == '1' or (vim.env.NVIM_OSC52 ~= '0' and vim.env.SSH_CONNECTION ~= nil)
